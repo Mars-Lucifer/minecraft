@@ -4,7 +4,9 @@
 # Мир, логи и всё, что генерирует сервер (кроме конфигов модов)
 data/*
 !data/config/
-/data/config/bountiful/errors.log
+# Файлы, которые сервер меняет во время работы
+data/config/bountiful/errors.log
+data/config/rpg_profiles.json
 
 # Резервные копии
 backups/*
