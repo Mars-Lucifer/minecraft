@@ -4,6 +4,7 @@
 # Мир, логи и всё, что генерирует сервер (кроме конфигов модов)
 data/*
 !data/config/
+/data/config/bountiful/errors.log
 
 # Резервные копии
 backups/*
