@@ -1,4 +1,4 @@
-﻿# Сервер RPG-сборки (NeoForge 1.21.1) в Docker
+# Сервер RPG-сборки (NeoForge 1.21.1) в Docker
 
 Всё лежит в одной папке `minecraft`:
 

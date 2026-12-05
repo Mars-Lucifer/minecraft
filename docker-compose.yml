@@ -1,4 +1,4 @@
-﻿services:
+services:
   mc:
     image: itzg/minecraft-server:java21
     container_name: mc
