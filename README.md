@@ -84,6 +84,19 @@ sudo nginx -t && sudo systemctl reload nginx
 
 Игроки заходят по адресу `IP_СЕРВЕРА:25565` (или просто `IP_СЕРВЕРА` — 25565 порт по умолчанию). Можно привязать домен A-записью и заходить по `mc.домен.ru`.
 
+## Первый запуск: оператор и белый список
+
+Сервер в пиратском режиме (`ONLINE_MODE=false`), поэтому операторов не задаём в настройках — образ пытается найти ник у Mojang и выдаёт ошибку `Could not resolve user from Playerdb`. Выдать один раз из консоли (сохраняется в `data/ops.json`):
+
+```bash
+docker exec mc rcon-cli "op MarsLucifer"
+docker exec mc rcon-cli "whitelist add MarsLucifer"
+docker exec mc rcon-cli "whitelist add myaakishhh"
+docker exec mc rcon-cli "whitelist on"
+```
+
+Ники вводить ровно так, как в TLauncher (регистр важен).
+
 ## Управление
 
 ```bash

@@ -33,7 +33,8 @@ services:
       DIFFICULTY: normal
       SPAWN_PROTECTION: 0
       SYNC_CHUNK_WRITES: "false"
-      OPS: ${OPS}
+      # OPS не задаём: при пиратке образ ищет ник у Mojang и падает.
+      # Оператора выдать один раз: docker exec mc rcon-cli "op <ник>"
       ENABLE_RCON: "true"
       RCON_PASSWORD: ${RCON_PASSWORD}
       TZ: Europe/Moscow
