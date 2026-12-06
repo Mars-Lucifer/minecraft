@@ -7,6 +7,7 @@ data/*
 # Файлы, которые сервер меняет во время работы
 data/config/bountiful/errors.log
 data/config/rpg_profiles.json
+/data/config/
 
 # Резервные копии
 backups/*
