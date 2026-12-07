@@ -15,10 +15,12 @@ services:
       VERSION: "1.21.1"
       NEOFORGE_VERSION: "21.1.267"
 
-      # Память: куча Java 4 ГБ + ~1 ГБ на саму JVM = до 5 ГБ на контейнер
+      # Память: куча Java 4.5 ГБ + ~1.5 ГБ на саму JVM (код ~90 модов, потоки,
+      # сетевые буферы) = до 6 ГБ на контейнер. Запас нужен, иначе ядро убивает java.
       INIT_MEMORY: 2G
-      MAX_MEMORY: 4G
+      MAX_MEMORY: 4608M
       USE_AIKAR_FLAGS: "true"
+      JVM_XX_OPTS: "-XX:MaxDirectMemorySize=512m -XX:ReservedCodeCacheSize=256m"
 
       # Моды из ./mods синхронизируются в /data/mods, удалённые моды убираются
       REMOVE_OLD_MODS: "TRUE"
@@ -44,7 +46,7 @@ services:
     deploy:
       resources:
         limits:
-          memory: 5g
+          memory: 6g
     healthcheck:
       test: ["CMD", "mc-health"]
       start_period: 5m
