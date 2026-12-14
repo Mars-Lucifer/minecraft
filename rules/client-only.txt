@@ -8,9 +8,11 @@ betterf3
 borderlesswindow
 chat_heads
 chatanimation
+controlling
 creativecore
 cutthrough
 diorama
+distanthorizons
 durabilitytooltip
 dynamic_fps
 entity_model_features
@@ -18,7 +20,7 @@ entity_texture_features
 entityculling
 epicdeathscreen
 fastipping
-fwa
+figura
 gpu_tape
 healight
 iceberg
@@ -28,6 +30,7 @@ invmove
 iris
 ixeris_dummy
 justzoom
+keybindspurger
 konkrete
 loot_journal
 mod_menu
