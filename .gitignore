@@ -12,3 +12,6 @@ data/config/rpg_profiles.json
 # Резервные копии
 backups/*
 !backups/.keep
+
+# Собирается скриптом prepare
+/.build/
