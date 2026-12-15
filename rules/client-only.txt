@@ -32,7 +32,6 @@ ixeris_dummy
 justzoom
 keybindspurger
 konkrete
-loot_journal
 mod_menu
 moreculling
 mousetweaks
