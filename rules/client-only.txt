@@ -22,7 +22,6 @@ epicdeathscreen
 fastipping
 figura
 gpu_tape
-healight
 iceberg
 immediatelyfast
 immersiveui
