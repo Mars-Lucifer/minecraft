@@ -21,6 +21,7 @@ entityculling
 epicdeathscreen
 fastipping
 figura
+figura_unchained
 gpu_tape
 iceberg
 immediatelyfast
@@ -40,6 +41,7 @@ obscure_tooltips
 octolib
 particle_core
 presencefootsteps
+punchy
 rsls
 searchables
 shouldersurfing
