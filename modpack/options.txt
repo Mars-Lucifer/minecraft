@@ -43,7 +43,7 @@ key_iris.keybind.shaderPackSelection:key.keyboard.unknown
 key_iris.keybind.wireframe:key.keyboard.unknown
 key_key.exposure.camera_controls:key.keyboard.unknown
 key_key.corpse.death_history:key.keyboard.u
-key_key.block_factorys_bosses.dodge_roll:key.keyboard.z
+key_key.block_factorys_bosses.dodge_roll:key.keyboard.unknown
 key_key.curios.open.desc:key.keyboard.e:CONTROL
 key_key.dynamic_fps.toggle_forced:key.keyboard.unknown
 key_key.dynamic_fps.toggle_disabled:key.keyboard.unknown
